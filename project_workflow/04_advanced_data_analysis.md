@@ -47,7 +47,7 @@ Business Findings:
 | 2011 | 3 | $485,165 | 150 | 150 |
 | … | … | … | … | … |
 
-![revenue_trend_2010_2014]()
+![revenue_trend_2010_2014](https://github.com/miftahcharini/VCI-Analysis/blob/main/image/revenue_performance.png)
 
 2. Cumulative Analysis
 
