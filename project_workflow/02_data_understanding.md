@@ -86,19 +86,19 @@ The following information provides additional context for understanding the data
 
 ### D. Data Categories
 
-Data dikategorikan berdasarkan table, ada data penjualan, data produk, dan data pelanggan.
+The data is categorized by table: sales data, product data, and customer data.
 
-Dalam table data penjualan, table gold.fact_sales memiliki 9 total kolom.
-- Metrik yang dapat digunakan dalam table ini yaitu sales_amount, quantity, dan price.
-- Dimensi yang dapat digunakan dalam table ini yaitu product_key, customer_key, order_date, shipping_date, dan due_date.
+In the sales data table, the `gold.fact_sales` table has a total of 9 columns.
+- The metrics that can be used in this table are `sales_amount`, `quantity`, and `price`.
+- The dimensions that can be used in this table are `product_key`, `customer_key`, `order_date`, `shipping_date`, and `due_date`.
 
-Dalam table data produk, table gold.dim_products memiliki total 11 kolom.
-- Metrik yang dapat digunakan dalam table ini yaitu cost.
-- Dimensi yang dapat digunakan dalam table ini yaitu product_key, product_name, category, subcategory, maintenance, product_line dan prd_start_dt.
+In the product data table, the `gold.dim_products` table has a total of 11 columns.
+- The metrics that can be used in this table are `cost`.
+- The dimensions that can be used in this table are `product_key`, `product_name`, `category`, `subcategory`, `maintenance`, `product_line`, and `prd_start_dt`.
 
-Dalam table data pelanggan, table gold.dim_cutomers memiliki total 10 kolom.
-- Tidak ada metrik yang dapat digunakan dalam table ini.
-- Dimensi yang dapat digunakan dalam table ini yaitu customer_key, first_name, last_name, country, marital_status, gender, dan birthdate.
+In the customer data table, `gold.dim_customers`, there are a total of 10 columns.
+- There are no metrics that can be used in this table.
+- The dimensions that can be used in this table are `customer_key`, `first_name`, `last_name`, `country`, `marital_status`, `gender`, and `birthdate`.
 
 ### E. Data Quality Assessment
 
