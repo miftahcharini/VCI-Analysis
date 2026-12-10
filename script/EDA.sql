@@ -60,9 +60,9 @@ from gold.fact_sales
 -- Find the youngest and the oldest customer
 select
 	min (birtdate) as oldest_birthdate,
-	datediff (year, min(birtdate), getdate()) as oldest_age,
+	datediff (year, min(birtdate), '2014-02-01') as oldest_age,
 	max (birtdate) as youngest_birthdate,
-	datediff (year, max(birtdate), getdate()) as youngest_age
+	datediff (year, max(birtdate), '2014-02-01') as youngest_age
 from gold.dim_customers
 
 --=============================================================================================================
